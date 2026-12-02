@@ -1,0 +1,76 @@
+/*
+ COLUMBINA'S ANGEL DRESSING ROOM — LIODEN CAVE CSS
+ Upload this file and columbina_cave_banner.png to the ROOT
+ of the GitHub repository. GitHub Pages image URL below is set
+ for the ticket-taker-css repository used earlier.
+*/
+:root {
+  --ink: #171018;
+  --wine: #482332;
+  --rose: #875064;
+  --blush: #d2a0a4;
+  --gold: #c8a36e;
+  --ivory: #f2e5dc;
+}
+html, body {
+  background: #171018 !important;
+  color: var(--ivory) !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+body {
+  background: radial-gradient(ellipse at top, #633b4b 0%, #2b1b26 48%, #120e16 100%) fixed !important;
+}
+body::before {
+  content: "";
+  display: block;
+  width: min(96%, 1050px);
+  aspect-ratio: 2 / 3;
+  max-height: 780px;
+  margin: 18px auto 26px;
+  background: #171018 url("https://gayhoesnot4you.github.io/ticket-taker-css/columbina_cave_banner.png") center 18% / contain no-repeat;
+  border: 3px solid var(--gold);
+  box-shadow: 0 0 0 5px rgba(72,35,50,.9), 0 12px 35px rgba(0,0,0,.75);
+}
+#main, #content, .container, .feature, .panel, div.feature, div.container {
+  background-color: rgba(23,16,24,.95) !important;
+  color: var(--ivory) !important;
+  border-color: rgba(200,163,110,.65) !important;
+}
+h1, h2, h3, h4, h5, h6 {
+  color: #e2bdc0 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  letter-spacing: .05em;
+  text-shadow: 1px 2px 3px #000 !important;
+}
+a, a:visited { color: #e5b9c0 !important; }
+a:hover { color: #fff0e8 !important; text-shadow: 0 0 7px rgba(229,185,192,.5); }
+table, tbody, tr, td, th { border-color: rgba(200,163,110,.3) !important; }
+th, thead td {
+  background: linear-gradient(180deg,#633b4b,#2b1b26) !important;
+  color: #f2d9d0 !important;
+}
+td { background-color: rgba(43,27,38,.75) !important; color: var(--ivory) !important; }
+button, input[type="submit"], input[type="button"], .btn, .button {
+  background: linear-gradient(180deg,#875064,#482332) !important;
+  color: var(--ivory) !important;
+  border: 1px solid var(--gold) !important;
+  border-radius: 2px !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+button:hover, input[type="submit"]:hover, input[type="button"]:hover, .btn:hover, .button:hover {
+  background: linear-gradient(180deg,#a56b7d,#633b4b) !important;
+  color: #fff0e8 !important;
+}
+input, textarea, select {
+  background: #1c131d !important;
+  color: var(--ivory) !important;
+  border: 1px solid rgba(200,163,110,.7) !important;
+}
+hr { border: 0 !important; border-top: 1px solid var(--gold) !important; }
+blockquote, .alert, .well {
+  background: rgba(72,35,50,.42) !important;
+  color: var(--ivory) !important;
+  border-left: 3px solid var(--gold) !important;
+}
+small, .small, .text-muted { color: #cdb9b0 !important; }
+::selection { background: var(--wine) !important; color: #fff0e8 !important; }
