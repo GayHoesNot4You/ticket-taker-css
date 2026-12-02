@@ -1,0 +1,116 @@
+/*
+  TICKET TAKER'S BOOTH — LIODEN CAVE CSS
+  Upload ticket_taker_booth_banner.png to the ROOT of your GitHub repository:
+  https://github.com/gayhoesnot4you/ticket-taker-css
+
+  This stylesheet expects the image to be named exactly:
+  ticket_taker_booth_banner.png
+*/
+
+:root {
+  --tt-ink: #090813;
+  --tt-navy: #111b35;
+  --tt-burgundy: #481522;
+  --tt-gold: #c99a48;
+  --tt-cream: #f1dfbd;
+}
+
+html, body {
+  background: #090813 !important;
+  color: var(--tt-cream) !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at top, #2a1a2b 0%, #111326 48%, #090813 100%) fixed !important;
+}
+
+/* Ticket Taker's illustrated welcome banner */
+body::before {
+  content: "";
+  display: block;
+  width: min(96%, 1050px);
+  aspect-ratio: 4 / 5;
+  max-height: 760px;
+  margin: 18px auto 26px;
+  background:
+    #090813
+    url("https://gayhoesnot4you.github.io/ticket-taker-css/ticket_taker_booth_banner.png")
+    center top / contain no-repeat;
+  border: 3px solid var(--tt-gold);
+  box-shadow:
+    0 0 0 5px rgba(72, 21, 34, .85),
+    0 12px 35px rgba(0, 0, 0, .75);
+}
+
+/* Dark velvet-style panels */
+#main, #content, .container, .feature, .panel,
+div.feature, div.container {
+  background-color: rgba(9, 8, 19, .94) !important;
+  color: var(--tt-cream) !important;
+  border-color: rgba(201, 154, 72, .7) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #e2bd78 !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  letter-spacing: .045em;
+  text-shadow: 1px 2px 3px #000 !important;
+}
+
+a, a:visited {
+  color: #e8c987 !important;
+}
+a:hover {
+  color: #fff0d0 !important;
+  text-shadow: 0 0 6px rgba(232, 201, 135, .55);
+}
+
+table, tbody, tr, td, th {
+  border-color: rgba(201, 154, 72, .35) !important;
+}
+th, thead td {
+  background: linear-gradient(180deg, #39202d, #171326) !important;
+  color: #e8c987 !important;
+}
+td {
+  background-color: rgba(17, 19, 38, .72) !important;
+  color: var(--tt-cream) !important;
+}
+
+button, input[type="submit"], input[type="button"], .btn, .button {
+  background: linear-gradient(180deg, #552132, #241322) !important;
+  color: #f1dfbd !important;
+  border: 1px solid var(--tt-gold) !important;
+  border-radius: 2px !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+button:hover, input[type="submit"]:hover, input[type="button"]:hover,
+.btn:hover, .button:hover {
+  background: linear-gradient(180deg, #713047, #39202d) !important;
+  color: #fff0d0 !important;
+}
+
+input, textarea, select {
+  background: #100d1b !important;
+  color: var(--tt-cream) !important;
+  border: 1px solid rgba(201, 154, 72, .75) !important;
+}
+
+hr {
+  border: 0 !important;
+  border-top: 1px solid var(--tt-gold) !important;
+}
+blockquote, .alert, .well {
+  background: rgba(72, 21, 34, .35) !important;
+  color: var(--tt-cream) !important;
+  border-left: 3px solid var(--tt-gold) !important;
+}
+small, .small, .text-muted {
+  color: #cbbd9e !important;
+}
+::selection {
+  background: var(--tt-burgundy) !important;
+  color: #fff0d0 !important;
+}
