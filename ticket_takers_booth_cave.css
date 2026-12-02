@@ -1,0 +1,186 @@
+/*
+  TICKET TAKER'S BOOTH
+  Harlequin's Freak Circus — Lioden CAVE CSS
+  Palette: burgundy, ink black, antique gold, faded ticket cream.
+
+  This is a cave-page stylesheet, not den/territory CSS.
+  It uses general page selectors so it can style the cave page itself.
+*/
+
+:root {
+  --tt-burgundy: #4b101e;
+  --tt-burgundy-dark: #260811;
+  --tt-ink: #100d10;
+  --tt-panel: #21151a;
+  --tt-panel-light: #302027;
+  --tt-gold: #b89552;
+  --tt-gold-soft: #d5bd86;
+  --tt-cream: #eadfc9;
+  --tt-muted: #bcae9b;
+}
+
+/* Main cave page */
+html,
+body {
+  background-color: var(--tt-ink) !important;
+  color: var(--tt-cream) !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+/* Background: restrained vintage-circus pinstripes */
+body {
+  background-image:
+    repeating-linear-gradient(
+      135deg,
+      rgba(184, 149, 82, 0.045) 0,
+      rgba(184, 149, 82, 0.045) 2px,
+      transparent 2px,
+      transparent 22px
+    ),
+    radial-gradient(ellipse at top, #4b101e 0%, #1c0d13 48%, #100d10 100%) !important;
+  background-attachment: fixed !important;
+}
+
+/* Main content panels and common Lioden content boxes */
+#main,
+#content,
+.container,
+.feature,
+.panel,
+div.feature,
+div.container {
+  background-color: rgba(33, 21, 26, 0.96) !important;
+  color: var(--tt-cream) !important;
+  border-color: rgba(184, 149, 82, 0.65) !important;
+}
+
+/* Give the main cave content a framed ticket-booth look */
+#main,
+#content,
+div.feature {
+  border: 1px solid var(--tt-gold) !important;
+  box-shadow:
+    0 0 0 4px rgba(75, 16, 30, 0.72),
+    0 0 0 5px rgba(184, 149, 82, 0.35),
+    0 12px 30px rgba(0, 0, 0, 0.55) !important;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.panel-heading,
+.feature h2 {
+  color: var(--tt-gold-soft) !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  letter-spacing: 0.07em !important;
+  text-shadow: 1px 2px 3px #000 !important;
+}
+
+/* Links */
+a,
+a:visited {
+  color: var(--tt-gold-soft) !important;
+  text-decoration-color: rgba(213, 189, 134, 0.65) !important;
+}
+
+a:hover {
+  color: #fff0cf !important;
+  text-shadow: 0 0 7px rgba(213, 189, 134, 0.5) !important;
+}
+
+/* Tables and information areas */
+table,
+tbody,
+tr,
+td,
+th {
+  border-color: rgba(184, 149, 82, 0.35) !important;
+}
+
+th,
+thead td {
+  background: linear-gradient(180deg, #541525, #32101b) !important;
+  color: var(--tt-gold-soft) !important;
+}
+
+td {
+  color: var(--tt-cream) !important;
+}
+
+/* Lion portraits: a thin antique-gold frame */
+img {
+  border-color: rgba(184, 149, 82, 0.45);
+}
+
+.lionImage img,
+img.lionImage,
+#lion_image img {
+  border: 2px solid var(--tt-gold) !important;
+  outline: 3px solid rgba(75, 16, 30, 0.85) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.65) !important;
+}
+
+/* Buttons and form controls */
+button,
+input[type="submit"],
+input[type="button"],
+.btn,
+.button {
+  background: linear-gradient(180deg, #6a1c2d, #350e19) !important;
+  color: var(--tt-cream) !important;
+  border: 1px solid var(--tt-gold) !important;
+  border-radius: 2px !important;
+  font-family: Georgia, "Times New Roman", serif !important;
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.08) !important;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="button"]:hover,
+.btn:hover,
+.button:hover {
+  background: linear-gradient(180deg, #84283d, #4b101e) !important;
+  color: #fff0cf !important;
+}
+
+/* Text fields */
+input,
+textarea,
+select {
+  background-color: #160f13 !important;
+  color: var(--tt-cream) !important;
+  border: 1px solid rgba(184, 149, 82, 0.7) !important;
+}
+
+/* Dividers */
+hr {
+  border: 0 !important;
+  border-top: 1px solid var(--tt-gold) !important;
+  opacity: 0.65;
+}
+
+/* Quote/notice-style boxes */
+blockquote,
+.alert,
+.well {
+  background: rgba(75, 16, 30, 0.35) !important;
+  color: var(--tt-cream) !important;
+  border-left: 3px solid var(--tt-gold) !important;
+}
+
+/* Keep small text readable */
+small,
+.small,
+.text-muted {
+  color: var(--tt-muted) !important;
+}
+
+/* Selection highlight */
+::selection {
+  background: var(--tt-burgundy) !important;
+  color: #fff0cf !important;
+}
